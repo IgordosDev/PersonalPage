@@ -4,3 +4,4 @@
 /img/**/*.webp filter=lfs diff=lfs merge=lfs -text
 /img/**/*.avif filter=lfs diff=lfs merge=lfs -text
 /img/**/*.gif  filter=lfs diff=lfs merge=lfs -text
+/img/**/*.ico filter=lfs diff=lfs merge=lfs -text
